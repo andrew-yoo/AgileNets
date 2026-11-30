@@ -119,3 +119,34 @@ Games: 1002, Wins: 441, Losses: 408, Draws: 153, Points: 517.5 (51.65 %)
 Ptnml(0-2): [77, 58, 208, 71, 87], WL/DD Ratio: 16.33
 LLR: 0.66 (22.3%) (-2.94, 2.94) [0.00, 10.00]
 ```
+
+## `20261130.agile`
+
+- Hash: `e4f52087ffc134e0f8e2b521cb37d521b9a56686b3bc79230278f453ca853ea2`
+- Arch: `(768->16)x2->1`
+
+### Training
+
+- Data: `20261129.vf`
+- WDL: 1.0
+- SB: 200
+
+### Notes
+
+```
+Results of 20261130 vs 20261124_random5 (20000 nodes, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 130.89 +/- 41.18, nElo: 134.92 +/- 38.43
+LOS: 100.00 %, DrawRatio: 27.39 %, PairsRatio: 3.38
+Games: 314, Wins: 196, Losses: 83, Draws: 35, Points: 213.5 (67.99 %)
+Ptnml(0-2): [14, 12, 43, 23, 65], WL/DD Ratio: inf
+LLR: 2.95 (100.3%) (-2.94, 2.94) [0.00, 10.00]
+```
+
+```
+Results of New vs Old (10+0.1, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 149.31 +/- 41.83, nElo: 166.81 +/- 41.14
+LOS: 100.00 %, DrawRatio: 27.74 %, PairsRatio: 5.19
+Games: 274, Wins: 168, Losses: 57, Draws: 49, Points: 192.5 (70.26 %)
+Ptnml(0-2): [9, 7, 38, 30, 53], WL/DD Ratio: 5.33
+LLR: 2.96 (100.6%) (-2.94, 2.94) [0.00, 10.00]
+```
