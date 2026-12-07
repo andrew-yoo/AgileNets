@@ -150,3 +150,51 @@ Games: 274, Wins: 168, Losses: 57, Draws: 49, Points: 192.5 (70.26 %)
 Ptnml(0-2): [9, 7, 38, 30, 53], WL/DD Ratio: 5.33
 LLR: 2.96 (100.6%) (-2.94, 2.94) [0.00, 10.00]
 ```
+
+## `20261206_16HL.agile`
+
+- Hash: `718dc0551a1ae6dae8a6ac492e342cb8752a267ad1065fb764fdaaf2563cc405`
+- Arch: `(768->16)x2->1`
+
+### Training
+
+- Data: `20261202.vf`, `20261206.vf`
+- WDL: 1.0
+- SB: 200
+
+### Notes
+
+Failed SPRT, but using it as a reference to compare 16 vs 32 HL nets trained on the same data.
+
+```
+Results of 20261206_16HL vs 20261130 (20000 nodes, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: -0.15 +/- 7.41, nElo: -0.16 +/- 8.13
+LOS: 48.43 %, DrawRatio: 37.38 %, PairsRatio: 0.98
+Games: 7020, Wins: 2958, Losses: 2961, Draws: 1101, Points: 3508.5 (49.98 %)
+Ptnml(0-2): [598, 510, 1312, 477, 613], WL/DD Ratio: 22.02
+LLR: -3.00 (-102.0%) (-2.94, 2.94) [0.00, 10.00]
+```
+
+## `20261206_32HL.agile`
+
+- Hash: `c7819203b5209954a7a2a216e91818e047ec325c6f5a292f0b9a7c3bbe497390`
+- Arch: `(768->32)x2->1`
+
+### Training
+
+- Data: `20261202.vf`, `20261206.vf`
+- WDL: 1.0
+- SB: 200
+
+### Notes
+
+Moving to 32 HL.
+
+```
+Results of 32HL vs 16HL (20000 nodes, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 138.82 +/- 39.75, nElo: 160.47 +/- 41.14
+LOS: 100.00 %, DrawRatio: 34.31 %, PairsRatio: 4.62
+Games: 274, Wins: 170, Losses: 66, Draws: 38, Points: 189.0 (68.98 %)
+Ptnml(0-2): [6, 10, 47, 22, 52], WL/DD Ratio: 14.67
+LLR: 2.95 (100.2%) (-2.94, 2.94) [0.00, 10.00]
+```
