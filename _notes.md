@@ -198,3 +198,65 @@ Games: 274, Wins: 170, Losses: 66, Draws: 38, Points: 189.0 (68.98 %)
 Ptnml(0-2): [6, 10, 47, 22, 52], WL/DD Ratio: 14.67
 LLR: 2.95 (100.2%) (-2.94, 2.94) [0.00, 10.00]
 ```
+
+```
+Results of 32HL vs 16HL (10+0.1, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 141.73 +/- 36.18, nElo: 186.81 +/- 42.56
+LOS: 100.00 %, DrawRatio: 37.50 %, PairsRatio: 7.89
+Games: 256, Wins: 157, Losses: 58, Draws: 41, Points: 177.5 (69.34 %)
+Ptnml(0-2): [3, 6, 48, 31, 40], WL/DD Ratio: 23.00
+LLR: 2.96 (100.4%) (-2.94, 2.94) [0.00, 10.00]
+```
+
+## `20261209_WDL_1_0.agile`
+
+- Hash: `69f160ee3962ea588b0140d97896ac98ec60599205457d781967c6053d4cac1c`
+- Arch: `(768->32)x2->1`
+
+### Training
+
+- Data: `20261209.vf`
+- WDL: 1.0
+- SB: 200
+
+### Notes
+
+```
+Results of 20261209 1.0 WDL vs 20261206 32 HL (20000 nodes, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 13.46 +/- 10.05, nElo: 15.94 +/- 11.89
+LOS: 99.57 %, DrawRatio: 42.13 %, PairsRatio: 1.19
+Games: 3280, Wins: 1401, Losses: 1274, Draws: 605, Points: 1703.5 (51.94 %)
+Ptnml(0-2): [210, 224, 691, 259, 256], WL/DD Ratio: 10.33
+LLR: 2.96 (100.6%) (-2.94, 2.94) [0.00, 10.00]
+```
+
+## `20261209_WDL_0_25.agile`
+
+- Hash: `e4ec83547f7cc01690cca8403578d215bb7dd0f7e0b66adf80628ba61b09c4cf`
+- SB: 200
+
+### Training
+
+- Data: `20261209.vf`
+- WDL: 0.25
+- SB: 200
+
+### Notes
+
+```
+Results of 0.25 WDL vs 1.0 WDL (20000 nodes, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 28.93 +/- 16.76, nElo: 32.78 +/- 18.89
+LOS: 99.97 %, DrawRatio: 39.54 %, PairsRatio: 1.35
+Games: 1300, Wins: 590, Losses: 482, Draws: 228, Points: 704.0 (54.15 %)
+Ptnml(0-2): [81, 86, 257, 96, 130], WL/DD Ratio: 10.17
+LLR: 2.97 (100.8%) (-2.94, 2.94) [0.00, 10.00]
+```
+
+```
+Results of 0.25 WDL vs 1.0 WDL (10+0.1, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 40.00 +/- 18.94, nElo: 51.53 +/- 24.17
+LOS: 100.00 %, DrawRatio: 40.30 %, PairsRatio: 1.72
+Games: 794, Wins: 347, Losses: 256, Draws: 191, Points: 442.5 (55.73 %)
+Ptnml(0-2): [29, 58, 160, 93, 57], WL/DD Ratio: 7.00
+LLR: 2.98 (101.2%) (-2.94, 2.94) [0.00, 10.00]
+```
