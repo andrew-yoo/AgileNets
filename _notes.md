@@ -313,3 +313,56 @@ Games: 288, Wins: 152, Losses: 59, Draws: 77, Points: 190.5 (66.15 %)
 Ptnml(0-2): [3, 15, 54, 30, 42], WL/DD Ratio: 2.38
 LLR: 2.97 (100.7%) (-2.94, 2.94) [0.00, 10.00]
 ```
+
+## `20261219_64HL.agile`
+
+- Hash: `08122b1698925a820a610e865fc593fdf1f62d994a301ade8b7b96127c21e3ff`
+- Arch: `(768->64)x2->1`
+
+### Training
+
+- Data: `20261219.vf`
+- WDL: 0.25
+- SB: 200
+
+### Notes
+
+```
+Results of 20261219_64HL vs 20261213_64HL (20000 nodes, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 18.80 +/- 12.74, nElo: 22.04 +/- 14.90
+LOS: 99.81 %, DrawRatio: 38.47 %, PairsRatio: 1.18
+Games: 2090, Wins: 883, Losses: 770, Draws: 437, Points: 1101.5 (52.70 %)
+Ptnml(0-2): [118, 177, 402, 170, 178], WL/DD Ratio: 7.93
+LLR: 2.94 (100.0%) (-2.94, 2.94) [0.00, 10.00]
+```
+
+## `20261219_128HL.agile`
+
+- Hash: `2219a47e161d55016675bf65ccb5c520386d4c9041c808d88698ec8e50014837`
+- Arch: `(768->128)x2->1`
+
+### Training
+
+- Data: `20261219.vf`
+- WDL: 0.25
+- SB: 200
+
+### Notes
+
+```
+Results of 128 HL vs 64 HL (20000 nodes, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 112.92 +/- 34.95, nElo: 130.77 +/- 37.60
+LOS: 100.00 %, DrawRatio: 29.27 %, PairsRatio: 3.46
+Games: 328, Wins: 179, Losses: 76, Draws: 73, Points: 215.5 (65.70 %)
+Ptnml(0-2): [10, 16, 48, 41, 49], WL/DD Ratio: 5.00
+LLR: 2.97 (101.0%) (-2.94, 2.94) [0.00, 10.00]
+```
+
+```
+Results of 128 HL vs 64 HL (10+0.1, NULL, 16MB, UHO_Lichess_4852_v1.epd):
+Elo: 95.90 +/- 30.50, nElo: 122.84 +/- 37.04
+LOS: 100.00 %, DrawRatio: 33.14 %, PairsRatio: 3.04
+Games: 338, Wins: 165, Losses: 74, Draws: 99, Points: 214.5 (63.46 %)
+Ptnml(0-2): [5, 23, 56, 46, 39], WL/DD Ratio: 2.73
+LLR: 2.97 (100.9%) (-2.94, 2.94) [0.00, 10.00]
+```
